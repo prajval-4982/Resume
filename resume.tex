@@ -1,0 +1,133 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[left=1in, right=1in, top=0.8in, bottom=0.8in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{fontenc}
+\usepackage{inputenc}
+\usepackage{parskip}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{ragged2e}
+
+% Remove paragraph indent
+\setlength{\parindent}{0pt}
+
+% Section formatting
+\titleformat{\section}
+  {\large\scshape\raggedright}
+  {}{0em}
+  {}
+  [\titlerule]
+
+\titlespacing{\section}{0pt}{6pt}{4pt}
+
+% Hyperlink styling
+\hypersetup{
+    colorlinks=true,
+    urlcolor=blue,
+    linkcolor=blue
+}
+
+\begin{document}
+
+%-----------------------------
+%  HEADER
+%-----------------------------
+\begin{center}
+    {\Huge \textbf{PRAJVAL RATHOD}} \\[6pt]
+    \href{mailto:sprajvalrathod4982@gmail.com}{sprajvalrathod4982@gmail.com}
+    \quad $|$ \quad
+    +919380797044
+\end{center}
+
+%-----------------------------
+%  EDUCATION
+%-----------------------------
+\section{Education}
+
+\textbf{M S Ramaiah Institute of Technology, Bangalore (Karnataka)} \hfill (2024--Ongoing) \\
+\quad Master of Computer Applications \hfill 8.62
+
+\medskip
+
+\textbf{S.B. Arts and K.C.P. Science College Vijayapura (Karnataka)} \hfill (Sep 2021--2024) \\
+\quad Bachelor of Science -- Computer Science \hfill 7.95
+
+\medskip
+
+\textbf{SAINIK SCHOOL BIJAPUR} \hfill (July 2020) \\
+\quad Higher Secondary \hfill 72\%
+
+\medskip
+
+\textbf{SAINIK SCHOOL BIJAPUR} \hfill (May 2018) \\
+\quad Secondary School \hfill 74.2\%
+
+%-----------------------------
+%  PROJECTS
+%-----------------------------
+\section{Projects}
+
+\textbf{Emotional Story Generator (Gen-AI / Local LLM)} ---
+\begin{itemize}[leftmargin=1.5em, itemsep=0pt, topsep=2pt]
+    \item Built a local AI-powered application that generates emotion-driven creative stories using the \textbf{Llama 3.2} model via \texttt{llama.cpp}, running entirely offline without external API costs.
+    \item Supports \textbf{multi-emotion blending} (e.g., Sadness + Hope) with fine-grained control over Emotional Intensity and Creativity (Temperature) sliders.
+    \item Implemented \textbf{real-time token streaming} for a ChatGPT-like experience, and a story export feature (download as \texttt{.txt}).
+    \item Tech Stack: \textbf{Python, FastAPI, llama-cpp-python, HTML, CSS, JavaScript}.
+\end{itemize}
+\medskip
+
+\textbf{VASTRAM -- Full Stack Laundry Management Web Application} ---
+\begin{itemize}[leftmargin=1.5em, itemsep=0pt, topsep=2pt]
+    \item Developed a full-stack web application for online laundry and dry-cleaning services using the \textbf{MERN stack} (MongoDB, Express.js, React.js, Node.js).
+    \item Implemented secure login with \textbf{JWT}, role-based access, and dynamic user profiles with order tracking.
+    \item Designed a responsive interface with \textbf{Tailwind CSS} and Context API for seamless, real-time interaction between frontend and backend.
+\end{itemize}
+\medskip
+
+\textbf{Anime Blog Website (Static Web Blog)} ---
+\begin{itemize}[leftmargin=1.5em, itemsep=0pt, topsep=2pt]
+    \item Developed a static website with anime recommendations, trailers, and images categorized by genres like action, adventure, and family, using \textbf{HTML, CSS, and JavaScript} for a responsive, user-friendly experience.
+\end{itemize}
+
+%-----------------------------
+%  SKILLS
+%-----------------------------
+\section{Skills}
+\begin{tabular}{@{} p{4cm} p{10cm} @{} }
+    \textbf{Programming Language:} & C, Python, Java \\
+    \textbf{Technical Skills:}     & HTML, CSS, JavaScript, FastAPI, React.js, Node.js \\
+    \textbf{Soft Skills:}          & Quick Learning, Teamwork, Communication Skill \\
+\end{tabular}
+
+%-----------------------------
+%  CERTIFICATES
+%-----------------------------
+\section{Certificates}
+\begin{itemize}[leftmargin=1.5em, itemsep=0pt, topsep=2pt]
+    \item NCC `C' Certificate
+\end{itemize}
+
+%-----------------------------
+%  EXTRA-CURRICULAR ACTIVITIES
+%-----------------------------
+\section{Extra-Curricular Activities}
+\begin{itemize}[leftmargin=1.5em, itemsep=0pt, topsep=2pt]
+    \item Reading Books
+    \item Traveling
+    \item Learning about new technologies
+    \item Personal growth
+\end{itemize}
+
+%-----------------------------
+%  DECLARATION
+%-----------------------------
+\vspace{1em}
+\noindent\textbf{\underline{Declaration:}} \\[4pt]
+\textit{I hereby declare that the information provided above is true to the based on my knowledge and belief. I am responsible for the authenticity of the details mentioned.}
+
+\vspace{2em}
+\hfill Prajval Rathod
+
+\end{document}
